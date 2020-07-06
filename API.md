@@ -31,5 +31,7 @@ Session create request is a json file containing containing creator's user id an
 | 204            |  empty              | No message in user's queue                                       |
 
 Remark (LM): I thing the polling mechanism should not be tied to a session. Primarily because it'd require creating a separate polling queue for checking for requests to join session. One msg queue per user seems to be a simpler desing than multiple message queues for each user.
+
 Remark (LM): I'm not sure if we need version in the uri. Although maybe some sort of 'namespaceing', i.e. prefixing everything with something like '/poker' might be useful.
+
 Remark (LM): I don't think we need to care about HTTP response codes that much - perks of using high level library. :-)
